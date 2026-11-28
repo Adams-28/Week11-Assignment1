@@ -1,0 +1,14 @@
+net\skillspire\library_system\LibrarySystemApplication.class
+net\skillspire\library_system\ValidationAspect.class
+net\skillspire\library_system\BookRepository.class
+net\skillspire\library_system\PublisherRepository.class
+net\skillspire\library_system\Book.class
+net\skillspire\library_system\GenreRepository.class
+net\skillspire\library_system\PerformanceAspect.class
+net\skillspire\library_system\LibraryService.class
+net\skillspire\library_system\Author.class
+net\skillspire\library_system\LoggingAspect.class
+net\skillspire\library_system\LibraryRunner.class
+net\skillspire\library_system\AuthorRepository.class
+net\skillspire\library_system\Publisher.class
+net\skillspire\library_system\Genre.class
